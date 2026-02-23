@@ -1,0 +1,139 @@
+2025-11-23T15:54:55.708+07:00  INFO 22284 --- [account-services] [restartedMain] c.e.a.AccountServicesApplication         : Starting AccountServicesApplication using Java 17.0.16 with PID 22284 (D:\c1024l1_jv103_spring_cloud\account-services\build\classes\java\main started by Admin in D:\c1024l1_jv103_spring_cloud\account-services)
+2025-11-23T15:54:55.716+07:00  INFO 22284 --- [account-services] [restartedMain] c.e.a.AccountServicesApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-11-23T15:54:55.775+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2025-11-23T15:54:55.775+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=account-services, profiles=[default], label=null, version=null, state=null
+2025-11-23T15:54:55.781+07:00  INFO 22284 --- [account-services] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-11-23T15:54:55.781+07:00  INFO 22284 --- [account-services] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-11-23T15:54:57.551+07:00  INFO 22284 --- [account-services] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-23T15:54:57.707+07:00  INFO 22284 --- [account-services] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 149 ms. Found 1 JPA repository interface.
+2025-11-23T15:54:58.105+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f70ad0fd-e111-389f-8793-ff93e913b157
+2025-11-23T15:54:59.120+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9081 (http)
+2025-11-23T15:54:59.120+07:00  INFO 22284 --- [account-services] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-23T15:54:59.120+07:00  INFO 22284 --- [account-services] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-11-23T15:54:59.199+07:00  INFO 22284 --- [account-services] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-23T15:54:59.199+07:00  INFO 22284 --- [account-services] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3418 ms
+2025-11-23T15:54:59.900+07:00  INFO 22284 --- [account-services] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-23T15:55:00.104+07:00  INFO 22284 --- [account-services] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7f08fd5f
+2025-11-23T15:55:00.108+07:00  INFO 22284 --- [account-services] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-23T15:55:00.153+07:00  INFO 22284 --- [account-services] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-23T15:55:00.208+07:00  INFO 22284 --- [account-services] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-11-23T15:55:00.245+07:00  INFO 22284 --- [account-services] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-23T15:55:00.558+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-23T15:55:00.642+07:00  WARN 22284 --- [account-services] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-23T15:55:00.643+07:00  WARN 22284 --- [account-services] [restartedMain] org.hibernate.orm.deprecation            : HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-11-23T15:55:00.660+07:00  INFO 22284 --- [account-services] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-23T15:55:01.534+07:00  INFO 22284 --- [account-services] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-23T15:55:01.610+07:00  INFO 22284 --- [account-services] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-23T15:55:02.268+07:00  WARN 22284 --- [account-services] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-23T15:55:02.411+07:00  WARN 22284 --- [account-services] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2025-11-23T15:55:02.570+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.c.openfeign.FeignClientFactoryBean   : For 'statistic-services' URL not provided. Will try picking an instance via load-balancing.
+2025-11-23T15:55:05.088+07:00  INFO 22284 --- [account-services] [restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-11-23T15:55:05.162+07:00  WARN 22284 --- [account-services] [restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-11-23T15:55:05.192+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 27 endpoints beneath base path '/actuator'
+2025-11-23T15:55:05.351+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-11-23T15:55:05.377+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-11-23T15:55:05.381+07:00  INFO 22284 --- [account-services] [restartedMain] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-11-23T15:55:05.389+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-11-23T15:55:05.389+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-11-23T15:55:05.389+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-11-23T15:55:05.389+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-11-23T15:55:05.389+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-11-23T15:55:05.389+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-11-23T15:55:05.390+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-11-23T15:55:05.658+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-11-23T15:55:05.661+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-11-23T15:55:05.664+07:00  INFO 22284 --- [account-services] [restartedMain] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-11-23T15:55:05.666+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1763888105666 with initial instances count: 1
+2025-11-23T15:55:05.681+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application ACCOUNT-SERVICES with eureka with status UP
+2025-11-23T15:55:05.682+07:00  INFO 22284 --- [account-services] [restartedMain] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1763888105682, current=UP, previous=STARTING]
+2025-11-23T15:55:05.684+07:00  INFO 22284 --- [account-services] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNT-SERVICES/Khanh:account-services:9081: registering service...
+2025-11-23T15:55:05.702+07:00  INFO 22284 --- [account-services] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9081 (http) with context path '/'
+2025-11-23T15:55:05.703+07:00  INFO 22284 --- [account-services] [restartedMain] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 9081
+2025-11-23T15:55:05.733+07:00  INFO 22284 --- [account-services] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNT-SERVICES/Khanh:account-services:9081 - registration status: 204
+2025-11-23T15:55:05.819+07:00  INFO 22284 --- [account-services] [restartedMain] c.e.a.AccountServicesApplication         : Started AccountServicesApplication in 11.523 seconds (process running for 14.039)
+2025-11-23T15:56:31.278+07:00  INFO 22284 --- [account-services] [http-nio-9081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-23T15:56:31.278+07:00  INFO 22284 --- [account-services] [http-nio-9081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-23T15:56:31.278+07:00  INFO 22284 --- [account-services] [http-nio-9081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-11-23T15:56:32.648+07:00  INFO 22284 --- [account-services] [http-nio-9081-exec-9] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 368 ms
+2025-11-23T15:56:45.342+07:00  WARN 22284 --- [account-services] [pool-2-thread-1] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: statistic-services
+2025-11-23T15:56:45.359+07:00  WARN 22284 --- [account-services] [pool-2-thread-1] RetryableFeignBlockingLoadBalancerClient : Service instance was not resolved, executing the original request
+2025-11-23T15:56:46.646+07:00 ERROR 22284 --- [account-services] [http-nio-9081-exec-10] c.e.a.client.impl.StatisticServiceImpl   : Statistic service is slow
+2025-11-23T15:56:46.862+07:00 DEBUG 22284 --- [account-services] [http-nio-9081-exec-10] org.hibernate.SQL                        : 
+    select
+        a1_0.id,
+        a1_0.name,
+        a1_0.password,
+        a1_0.username 
+    from
+        account a1_0
+2025-11-23T15:56:46.950+07:00 DEBUG 22284 --- [account-services] [http-nio-9081-exec-10] org.hibernate.SQL                        : 
+    select
+        r1_0.account_id,
+        r1_0.role 
+    from
+        user_role r1_0 
+    where
+        r1_0.account_id=?
+2025-11-23T15:56:46.959+07:00 DEBUG 22284 --- [account-services] [http-nio-9081-exec-10] org.hibernate.SQL                        : 
+    select
+        r1_0.account_id,
+        r1_0.role 
+    from
+        user_role r1_0 
+    where
+        r1_0.account_id=?
+2025-11-23T15:56:46.960+07:00 DEBUG 22284 --- [account-services] [http-nio-9081-exec-10] org.hibernate.SQL                        : 
+    select
+        r1_0.account_id,
+        r1_0.role 
+    from
+        user_role r1_0 
+    where
+        r1_0.account_id=?
+2025-11-23T15:56:46.964+07:00 DEBUG 22284 --- [account-services] [http-nio-9081-exec-10] org.hibernate.SQL                        : 
+    select
+        r1_0.account_id,
+        r1_0.role 
+    from
+        user_role r1_0 
+    where
+        r1_0.account_id=?
+2025-11-23T15:56:46.965+07:00 DEBUG 22284 --- [account-services] [http-nio-9081-exec-10] org.hibernate.SQL                        : 
+    select
+        r1_0.account_id,
+        r1_0.role 
+    from
+        user_role r1_0 
+    where
+        r1_0.account_id=?
+2025-11-23T15:56:46.965+07:00 DEBUG 22284 --- [account-services] [http-nio-9081-exec-10] org.hibernate.SQL                        : 
+    select
+        r1_0.account_id,
+        r1_0.role 
+    from
+        user_role r1_0 
+    where
+        r1_0.account_id=?
+2025-11-23T16:00:05.408+07:00  INFO 22284 --- [account-services] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-11-23T16:05:05.424+07:00  INFO 22284 --- [account-services] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-11-23T16:10:05.428+07:00  INFO 22284 --- [account-services] [AsyncResolver-bootstrap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-11-23T16:14:50.566+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] o.s.c.n.e.s.EurekaServiceRegistry        : Unregistering application ACCOUNT-SERVICES with eureka with status DOWN
+2025-11-23T16:14:50.566+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1763889290566, current=DOWN, previous=UP]
+2025-11-23T16:14:50.567+07:00  INFO 22284 --- [account-services] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNT-SERVICES/Khanh:account-services:9081: registering service...
+2025-11-23T16:14:50.574+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-23T16:14:50.585+07:00  INFO 22284 --- [account-services] [DiscoveryClient-InstanceInfoReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNT-SERVICES/Khanh:account-services:9081 - registration status: 204
+2025-11-23T16:14:50.618+07:00  INFO 22284 --- [account-services] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-11-23T16:14:50.635+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-11-23T16:14:50.641+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-11-23T16:14:50.661+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-11-23T16:14:50.664+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Shutting down DiscoveryClient ...
+2025-11-23T16:14:53.674+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Unregistering ...
+2025-11-23T16:14:53.695+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ACCOUNT-SERVICES/Khanh:account-services:9081 - deregister  status: 200
+2025-11-23T16:14:53.695+07:00  INFO 22284 --- [account-services] [SpringApplicationShutdownHook] com.netflix.discovery.DiscoveryClient    : Completed shut down of DiscoveryClient
